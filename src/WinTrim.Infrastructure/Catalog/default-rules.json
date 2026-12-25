@@ -1,0 +1,424 @@
+[
+  {
+    "Id": "Microsoft.Copilot",
+    "DisplayName": "Windows Copilot & AI Shell",
+    "Category": "AI & Copilot",
+    "Kind": "AppxPackage",
+    "Risk": "Safe",
+    "SizeMb": 190,
+    "RamMb": 210,
+    "ProcessCount": 4,
+    "Description": "#17 Copilot yapay zeka arayüzü ve arka plan servisi.",
+    "DependsOn": [],
+    "RequiredBy": []
+  },
+  {
+    "Id": "Windows.Recall.Stub",
+    "DisplayName": "Windows Recall (Snapshot AI)",
+    "Category": "AI & Copilot",
+    "Kind": "OptionalFeature",
+    "Risk": "Safe",
+    "SizeMb": 140,
+    "RamMb": 150,
+    "ProcessCount": 2,
+    "Description": "#17 24H2 Recall ekran geçmişi indeksleme.",
+    "DependsOn": [],
+    "RequiredBy": []
+  },
+  {
+    "Id": "MicrosoftWindows.Client.WebExperience",
+    "DisplayName": "Windows Widgets",
+    "Category": "AI & Copilot",
+    "Kind": "AppxPackage",
+    "Risk": "Safe",
+    "SizeMb": 120,
+    "RamMb": 180,
+    "ProcessCount": 5,
+    "Description": "#18 WebView2'ye dokunmadan sadece Widgets panelini kaldırır.",
+    "DependsOn": [
+      "EdgeWebView2"
+    ],
+    "RequiredBy": []
+  },
+  {
+    "Id": "Microsoft.Clipchamp",
+    "DisplayName": "Clipchamp Video Editör",
+    "Category": "Mağaza Uygulamaları",
+    "Kind": "AppxPackage",
+    "Risk": "Safe",
+    "SizeMb": 185,
+    "RamMb": 20,
+    "ProcessCount": 0,
+    "Description": "Bulut video düzenleyici.",
+    "DependsOn": [],
+    "RequiredBy": []
+  },
+  {
+    "Id": "Microsoft.BingWeather",
+    "DisplayName": "Hava Durumu (Weather)",
+    "Category": "Mağaza Uygulamaları",
+    "Kind": "AppxPackage",
+    "Risk": "Safe",
+    "SizeMb": 42,
+    "RamMb": 15,
+    "ProcessCount": 0,
+    "Description": "Hava durumu uygulaması.",
+    "DependsOn": [],
+    "RequiredBy": []
+  },
+  {
+    "Id": "Microsoft.BingNews",
+    "DisplayName": "Haberler (News)",
+    "Category": "Mağaza Uygulamaları",
+    "Kind": "AppxPackage",
+    "Risk": "Safe",
+    "SizeMb": 38,
+    "RamMb": 15,
+    "ProcessCount": 0,
+    "Description": "Haber akışı uygulaması.",
+    "DependsOn": [],
+    "RequiredBy": []
+  },
+  {
+    "Id": "Microsoft.MicrosoftSolitaireCollection",
+    "DisplayName": "Solitaire Koleksiyonu",
+    "Category": "Mağaza Uygulamaları",
+    "Kind": "AppxPackage",
+    "Risk": "Safe",
+    "SizeMb": 68,
+    "RamMb": 0,
+    "ProcessCount": 0,
+    "Description": "Kart oyunları.",
+    "DependsOn": [],
+    "RequiredBy": []
+  },
+  {
+    "Id": "Microsoft.PowerAutomateDesktop",
+    "DisplayName": "Power Automate Desktop",
+    "Category": "Mağaza Uygulamaları",
+    "Kind": "AppxPackage",
+    "Risk": "Safe",
+    "SizeMb": 210,
+    "RamMb": 45,
+    "ProcessCount": 1,
+    "Description": "Otomasyon aracı.",
+    "DependsOn": [],
+    "RequiredBy": []
+  },
+  {
+    "Id": "Microsoft.Todos",
+    "DisplayName": "Microsoft To Do",
+    "Category": "Mağaza Uygulamaları",
+    "Kind": "AppxPackage",
+    "Risk": "Safe",
+    "SizeMb": 31,
+    "RamMb": 10,
+    "ProcessCount": 0,
+    "Description": "Görev listesi.",
+    "DependsOn": [],
+    "RequiredBy": []
+  },
+  {
+    "Id": "Microsoft.WindowsMaps",
+    "DisplayName": "Haritalar (Maps)",
+    "Category": "Mağaza Uygulamaları",
+    "Kind": "AppxPackage",
+    "Risk": "Safe",
+    "SizeMb": 55,
+    "RamMb": 10,
+    "ProcessCount": 0,
+    "Description": "Çevrimdışı haritalar.",
+    "DependsOn": [],
+    "RequiredBy": []
+  },
+  {
+    "Id": "Microsoft.GamingApp",
+    "DisplayName": "Xbox Uygulaması",
+    "Category": "Mağaza Uygulamaları",
+    "Kind": "AppxPackage",
+    "Risk": "Safe",
+    "SizeMb": 145,
+    "RamMb": 120,
+    "ProcessCount": 3,
+    "Description": "Xbox istemcisi.",
+    "DependsOn": [
+      "Microsoft.XboxIdentityProvider"
+    ],
+    "RequiredBy": []
+  },
+  {
+    "Id": "DiagTrack",
+    "DisplayName": "Telemetri (DiagTrack)",
+    "Category": "Hizmetler & Telemetri",
+    "Kind": "SystemService",
+    "Risk": "Safe",
+    "SizeMb": 48,
+    "RamMb": 140,
+    "ProcessCount": 2,
+    "Description": "#19/#80 Ana telemetri hizmeti.",
+    "DependsOn": [],
+    "RequiredBy": []
+  },
+  {
+    "Id": "dmwappushservice",
+    "DisplayName": "WAP Push Telemetri",
+    "Category": "Hizmetler & Telemetri",
+    "Kind": "SystemService",
+    "Risk": "Safe",
+    "SizeMb": 12,
+    "RamMb": 25,
+    "ProcessCount": 1,
+    "Description": "#19/#80 Telemetri yönlendirici.",
+    "DependsOn": [],
+    "RequiredBy": []
+  },
+  {
+    "Id": "MapsBroker",
+    "DisplayName": "Haritalar Yöneticisi (MapsBroker)",
+    "Category": "Hizmetler & Telemetri",
+    "Kind": "SystemService",
+    "Risk": "Safe",
+    "SizeMb": 8,
+    "RamMb": 18,
+    "ProcessCount": 1,
+    "Description": "#19 Harita arka plan servisi.",
+    "DependsOn": [],
+    "RequiredBy": []
+  },
+  {
+    "Id": "Fax",
+    "DisplayName": "Windows Faks Hizmeti",
+    "Category": "Hizmetler & Telemetri",
+    "Kind": "SystemService",
+    "Risk": "Safe",
+    "SizeMb": 16,
+    "RamMb": 12,
+    "ProcessCount": 1,
+    "Description": "#19 Eski faks servisi.",
+    "DependsOn": [],
+    "RequiredBy": []
+  },
+  {
+    "Id": "RetailDemo",
+    "DisplayName": "Retail Demo Hizmeti",
+    "Category": "Hizmetler & Telemetri",
+    "Kind": "SystemService",
+    "Risk": "Safe",
+    "SizeMb": 22,
+    "RamMb": 18,
+    "ProcessCount": 1,
+    "Description": "#19 Mağaza demo servisi.",
+    "DependsOn": [],
+    "RequiredBy": []
+  },
+  {
+    "Id": "WinSxS.ResetBase",
+    "DisplayName": "WinSxS /ResetBase Temizliği",
+    "Category": "WinSxS & Küçültme",
+    "Kind": "DismPackage",
+    "Risk": "Caution",
+    "SizeMb": 640,
+    "RamMb": 0,
+    "ProcessCount": 0,
+    "Description": "#12 Eski güncelleme yedeklerini kalıcı temizler.",
+    "DependsOn": [],
+    "RequiredBy": [
+      "Eski Güncelleme Geri Alma"
+    ]
+  },
+  {
+    "Id": "LangPack.Unused",
+    "DisplayName": "Ek Dil & Klavye Paketleri",
+    "Category": "WinSxS & Küçültme",
+    "Kind": "OptionalFeature",
+    "Risk": "Safe",
+    "SizeMb": 330,
+    "RamMb": 20,
+    "ProcessCount": 0,
+    "Description": "#13 TR/EN dışı dil ve klavye paketleri.",
+    "DependsOn": [],
+    "RequiredBy": []
+  },
+  {
+    "Id": "Fonts.UnusedAsian",
+    "DisplayName": "Nadir / Asya Font Paketleri",
+    "Category": "WinSxS & Küçültme",
+    "Kind": "OptionalFeature",
+    "Risk": "Safe",
+    "SizeMb": 260,
+    "RamMb": 0,
+    "ProcessCount": 0,
+    "Description": "#14 Kullanılmayan yazı tipi paketleri.",
+    "DependsOn": [],
+    "RequiredBy": []
+  },
+  {
+    "Id": "Microsoft-Windows-IE-Mode",
+    "DisplayName": "Internet Explorer (Eski)",
+    "Category": "WinSxS & Küçültme",
+    "Kind": "OptionalFeature",
+    "Risk": "Safe",
+    "SizeMb": 28,
+    "RamMb": 0,
+    "ProcessCount": 0,
+    "Description": "Eski IE kalıntıları.",
+    "DependsOn": [],
+    "RequiredBy": []
+  },
+  {
+    "Id": "Microsoft.OneDrive",
+    "DisplayName": "Microsoft OneDrive",
+    "Category": "Tarayıcı & Bulut",
+    "Kind": "OfflinePolicy",
+    "Risk": "Caution",
+    "SizeMb": 190,
+    "RamMb": 145,
+    "ProcessCount": 2,
+    "Description": "Bulut dosya eşitleme.",
+    "DependsOn": [],
+    "RequiredBy": [
+      "Dosya Eşitleme Menüsü"
+    ]
+  },
+  {
+    "Id": "Microsoft.Edge",
+    "DisplayName": "Microsoft Edge Tarayıcı",
+    "Category": "Tarayıcı & Bulut",
+    "Kind": "OfflinePolicy",
+    "Risk": "Caution",
+    "SizeMb": 420,
+    "RamMb": 280,
+    "ProcessCount": 5,
+    "Description": "İsteğe bağlı kaldırılır; WebView2 kilitlidir.",
+    "DependsOn": [
+      "EdgeWebView2"
+    ],
+    "RequiredBy": [
+      "ms-edge Bağlantıları"
+    ]
+  },
+  {
+    "Id": "Windows.Update.Core",
+    "DisplayName": "Windows Update Çekirdeği",
+    "Category": "Sistem & Güvenlik",
+    "Kind": "DismPackage",
+    "Risk": "Risky",
+    "SizeMb": 380,
+    "RamMb": 220,
+    "ProcessCount": 3,
+    "Description": "Güncelleme altyapısı.",
+    "DependsOn": [],
+    "RequiredBy": [
+      "SFC /scannow",
+      "Store Güncellemeleri"
+    ]
+  },
+  {
+    "Id": "Windows.WinRE",
+    "DisplayName": "WinRE (Kurtarma Ortamı)",
+    "Category": "Sistem & Güvenlik",
+    "Kind": "DismPackage",
+    "Risk": "Risky",
+    "SizeMb": 520,
+    "RamMb": 0,
+    "ProcessCount": 0,
+    "Description": "Kurtarma ve sıfırlama ortamı.",
+    "DependsOn": [],
+    "RequiredBy": [
+      "Sistem Sıfırlama"
+    ]
+  },
+  {
+    "Id": "EdgeWebView2",
+    "DisplayName": "Edge WebView2 Runtime",
+    "Category": "Çekirdek (Korumalı)",
+    "Kind": "ProtectedCore",
+    "Risk": "Protected",
+    "SizeMb": 0,
+    "RamMb": 0,
+    "ProcessCount": 0,
+    "Description": "ASLA KALDIRILAMAZ.",
+    "DependsOn": [],
+    "RequiredBy": [
+      "Modern UI",
+      "Widgets"
+    ]
+  },
+  {
+    "Id": "Driver.IntelRST",
+    "DisplayName": "Intel RST VMD Depolama Sürücüsü",
+    "Category": "Çekirdek (Korumalı)",
+    "Kind": "ProtectedDriver",
+    "Risk": "Protected",
+    "SizeMb": 0,
+    "RamMb": 0,
+    "ProcessCount": 0,
+    "Description": "#16 Kurulumda disk görünmeme hatasını önlemek için kilitlidir.",
+    "DependsOn": [],
+    "RequiredBy": [
+      "ISO Kurulum"
+    ]
+  },
+  {
+    "Id": "Driver.NVMe",
+    "DisplayName": "NVMe / StorNVMe Sürücüsü",
+    "Category": "Çekirdek (Korumalı)",
+    "Kind": "ProtectedDriver",
+    "Risk": "Protected",
+    "SizeMb": 0,
+    "RamMb": 0,
+    "ProcessCount": 0,
+    "Description": "#16 NVMe disk algılama için kilitlidir.",
+    "DependsOn": [],
+    "RequiredBy": [
+      "ISO Kurulum",
+      "Windows Boot"
+    ]
+  },
+  {
+    "Id": "Microsoft-Windows-Kernel",
+    "DisplayName": "Windows Kernel & HAL",
+    "Category": "Çekirdek (Korumalı)",
+    "Kind": "ProtectedCore",
+    "Risk": "Protected",
+    "SizeMb": 0,
+    "RamMb": 0,
+    "ProcessCount": 0,
+    "Description": "İşletim sistemi çekirdeği.",
+    "DependsOn": [],
+    "RequiredBy": [
+      "Tüm OS"
+    ]
+  },
+  {
+    "Id": "Microsoft-Windows-Boot",
+    "DisplayName": "Boot / WinPE Setup",
+    "Category": "Çekirdek (Korumalı)",
+    "Kind": "ProtectedCore",
+    "Risk": "Protected",
+    "SizeMb": 0,
+    "RamMb": 0,
+    "ProcessCount": 0,
+    "Description": "Önyükleme ve kurulum motoru.",
+    "DependsOn": [],
+    "RequiredBy": [
+      "ISO Boot",
+      "boot.wim"
+    ]
+  },
+  {
+    "Id": "Microsoft-Windows-FileSystem",
+    "DisplayName": "NTFS / Dosya Sistemi",
+    "Category": "Çekirdek (Korumalı)",
+    "Kind": "ProtectedCore",
+    "Risk": "Protected",
+    "SizeMb": 0,
+    "RamMb": 0,
+    "ProcessCount": 0,
+    "Description": "Dosya sistemi sürücüleri.",
+    "DependsOn": [],
+    "RequiredBy": [
+      "Disk Erişimi"
+    ]
+  }
+]

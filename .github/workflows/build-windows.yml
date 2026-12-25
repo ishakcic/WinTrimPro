@@ -1,0 +1,43 @@
+name: Build WinTrim Pro v3 (Windows x64)
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup .NET 8 SDK
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+
+      - name: Restore Dependencies
+        run: dotnet restore WinTrimPro.sln
+
+      - name: Run Unit Tests
+        run: dotnet test tests/WinTrim.Core.Tests/WinTrim.Core.Tests.csproj -c Release --no-restore
+
+      - name: Publish Single-File WPF Executable (win-x64)
+        run: >
+          dotnet publish src/WinTrim.App/WinTrim.App.csproj
+          -c Release
+          -r win-x64
+          --self-contained true
+          -p:PublishSingleFile=true
+          -p:IncludeNativeLibrariesForSelfExtract=true
+          -o publish/win-x64
+
+      - name: Upload WinTrim Pro v3 Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: WinTrimPro-v3-win-x64
+          path: publish/win-x64/
